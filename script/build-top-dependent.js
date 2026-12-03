@@ -33,8 +33,7 @@ while (true) {
   }
 }
 
-// The data is already sorted on most-depended-on first.
-const result = data.map((d) => d.name)
+const result = [...new Set(data.map((d) => d.name))]
 
 await fs.writeFile(
   new URL('../lib/top-dependent.js', import.meta.url),

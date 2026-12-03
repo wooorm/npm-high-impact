@@ -33,8 +33,7 @@ while (true) {
   }
 }
 
-// The data is already sorted on most-downloaded first.
-const result = data.map((d) => d.name)
+const result = [...new Set(data.map((d) => d.name))]
 
 await fs.writeFile(
   new URL('../lib/top-download.js', import.meta.url),
