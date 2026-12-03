@@ -1,7 +1,6 @@
 # npm-high-impact
 
 [![Build][badge-build-image]][badge-build-url]
-[![Coverage][badge-coverage-image]][badge-coverage-url]
 [![Downloads][badge-downloads-image]][badge-downloads-url]
 [![Size][badge-size-image]][badge-size-url]
 
@@ -18,7 +17,6 @@ The high-impact (popular) packages of npm.
   * [`npmTopDependents`](#npmtopdependents)
   * [`npmTopDownloads`](#npmtopdownloads)
 * [Data](#data)
-* [Scripts](#scripts)
 * [Types](#types)
 * [Compatibility](#compatibility)
 * [Related](#related)
@@ -51,12 +49,6 @@ install with [npm][npmjs-install]:
 npm install npm-high-impact
 ```
 
-In Deno with [`esm.sh`][esmsh]:
-
-```js
-import {npmHighImpact} from 'https://esm.sh/npm-high-impact@1'
-```
-
 In browsers with [`esm.sh`][esmsh]:
 
 ```html
@@ -75,7 +67,7 @@ console.log(npmHighImpact)
 ```
 
 ```js
-15113
+17338
 [
   'semver',
   'ansi-styles',
@@ -126,10 +118,6 @@ Sorted by most downloaded first.
 > There are some false-positives,
 > such that download counts can be gamed.
 
-## Scripts
-
-This repo includes several scripts to crawl different services.
-
 ###### All packages
 
 ```sh
@@ -143,7 +131,7 @@ Slightly less complete as actually using npm,
 but as npm is unusable,
 I’ll take it.
 
-###### Top downloads
+###### Build
 
 ```sh
 node script/build-top-dependent.js
@@ -163,7 +151,6 @@ It exports no additional types.
 This package is at least compatible with all maintained versions of Node.js.
 As of now,
 that is Node.js 16+.
-It also works in Deno and modern browsers.
 
 ## Related
 
@@ -196,10 +183,6 @@ This package is safe.
 [badge-build-image]: https://github.com/wooorm/npm-high-impact/workflows/main/badge.svg
 
 [badge-build-url]: https://github.com/wooorm/npm-high-impact/actions
-
-[badge-coverage-image]: https://img.shields.io/codecov/c/github/wooorm/npm-high-impact.svg
-
-[badge-coverage-url]: https://codecov.io/github/wooorm/npm-high-impact
 
 [badge-downloads-image]: https://img.shields.io/npm/dm/npm-high-impact.svg
 
