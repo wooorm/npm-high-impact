@@ -1,26 +1,36 @@
-/* eslint-disable max-depth */
-/* eslint-disable camelcase */
-/* eslint-disable no-await-in-loop */
-
 /**
  * @typedef Package
+ *   Package from the API.
  * @property {number} dependent_packages_count
+ *   Number of packages that depend on this package.
  * @property {number} downloads
+ *   Number of downloads.
  * @property {string} name
+ *   Name.
  *
  * @typedef ResultDependentPackagesCount
+ *   Result for dependents.
  * @property {number} dependent_packages_count
+ *   Number of packages that depend on this package.
  * @property {string} name
+ *   Name.
  *
  * @typedef ResultDownloads
+ *   Result for downloads.
  * @property {number} downloads
+ *   Number of downloads.
  * @property {string} name
+ *   Name.
  *
  * @typedef {ResultDependentPackagesCount | ResultDownloads} Result
+ *   Result.
  *
  * @typedef Search
+ *   Search.
  * @property {Exclude<keyof Package, 'name'>} field
+ *   Field to sort by.
  * @property {number} min
+ *   Minimum value of `field`.
  */
 
 import assert from 'node:assert/strict'
@@ -154,7 +164,12 @@ for (const {field, min} of searches) {
 }
 
 /**
+ * Wait.
+ *
  * @param {number} ms
+ *   Milliseconds.
+ * @returns {Promise<undefined>}
+ *   Nothing.
  */
 async function sleep(ms) {
   await new Promise(function (resolve) {

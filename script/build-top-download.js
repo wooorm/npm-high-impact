@@ -1,5 +1,3 @@
-/* eslint-disable no-await-in-loop */
-
 /**
  * @import {ResultDownloads} from './crawl-packages.js'
  */
