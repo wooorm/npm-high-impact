@@ -33,6 +33,13 @@ while (true) {
   }
 }
 
+data.sort(function (a, b) {
+  return (
+    b.dependent_packages_count - a.dependent_packages_count ||
+    (a.name < b.name ? -1 : a.name > b.name ? 1 : 0)
+  )
+})
+
 const result = [...new Set(data.map((d) => d.name))]
 
 await fs.writeFile(

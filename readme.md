@@ -67,18 +67,18 @@ console.log(npmHighImpact)
 ```
 
 ```js
-17338
+23003
 [
   'semver',
+  'minimatch',
   'ansi-styles',
   'debug',
-  'chalk',
-  'minimatch',
-  'supports-color',
-  'strip-ansi',
+  'brace-expansion',
+  'lru-cache',
+  'commander',
   'ms',
-  'ansi-regex',
   'string-width',
+  'picomatch',
   // …
 ]
 ```
